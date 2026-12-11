@@ -42,3 +42,7 @@ bash scripts/make-dmg.sh 0.1.0                     # disk images in dist/0.1.0/
 ```
 
 This repository holds the releases and this page.
+
+## License
+
+[MIT](LICENSE)
